@@ -1,4 +1,4 @@
-# Hunt Map Overlay by sKhaled
+# Hunt Map Overlay by sKhaled modded by VibexC
 
 A lightweight, real-time Windows overlay for Hunt: Showdown that
 displays map POIs directly on screen.\
@@ -259,6 +259,6 @@ See the `LICENSE` file for full details.
 
 ## Author
 
-**sKhaled**
+**sKhaled modded by VibexC**
 
 If you improve this project, contributions and forks are welcome.
