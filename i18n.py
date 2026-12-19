@@ -23,14 +23,33 @@
 # (code, display name) — display name shown in the language selector, in its own script.
 LANGUAGES = [
     ("en", "English"),
-    ("zh", "中文"),
-    ("ru", "Русский"),
+    ("de", "Deutsch"),
+    ("fr", "Français"),
+    ("it", "Italiano"),
+    ("pt", "Português"),
     ("es", "Español"),
+    ("ja", "日本語"),
+    ("zh", "中文"),
 ]
 
 _CODES = {c for c, _ in LANGUAGES}
 
 _TR = {
+    "de": {
+        "Hunt Map Overlay":"Hunt-Karten-Overlay", "Types":"Kategorien", "Keybinds":"Tastenbelegung", "Presets":"Profile", "Settings":"Einstellungen", "Language:":"Sprache:", "Map:":"Karte:", "Scale:":"Skalierung:", "Reset Colors":"Farben zurücksetzen", "Unselect all":"Alle abwählen", "Minimize to system tray":"In den Infobereich minimieren", "Hold Tab to show overlay":"Tab gedrückt halten, um das Overlay anzuzeigen", "Block Shift+Tab":"Shift+Tab blockieren", "Reset to Default Config":"Standardeinstellungen wiederherstellen", "Force Refresh":"Aktualisieren erzwingen", "Pick Color":"Farbe auswählen", "Hue":"Farbton", "Hex":"Hex", "OK":"OK", "Cancel":"Abbrechen", "Circle":"Kreis", "Square":"Quadrat", "Diamond":"Raute", "Triangle":"Dreieck", "Star":"Stern", "Dot size":"Punktgröße", "Outline color":"Umrandungsfarbe"
+    },
+    "fr": {
+        "Hunt Map Overlay":"Superposition de carte Hunt", "Types":"Catégories", "Keybinds":"Raccourcis", "Presets":"Profils", "Settings":"Paramètres", "Language:":"Langue :", "Map:":"Carte :", "Scale:":"Échelle :", "Reset Colors":"Réinitialiser les couleurs", "Unselect all":"Tout désélectionner", "Minimize to system tray":"Réduire dans la zone de notification", "Hold Tab to show overlay":"Maintenir Tab pour afficher l’overlay", "Block Shift+Tab":"Bloquer Shift+Tab", "Reset to Default Config":"Réinitialiser la configuration", "Force Refresh":"Forcer l’actualisation", "Pick Color":"Choisir une couleur", "Hue":"Teinte", "Hex":"Hex", "OK":"OK", "Cancel":"Annuler", "Circle":"Cercle", "Square":"Carré", "Diamond":"Losange", "Triangle":"Triangle", "Star":"Étoile", "Dot size":"Taille du point", "Outline color":"Couleur du contour"
+    },
+    "it": {
+        "Hunt Map Overlay":"Overlay mappa Hunt", "Types":"Categorie", "Keybinds":"Tasti", "Presets":"Profili", "Settings":"Impostazioni", "Language:":"Lingua:", "Map:":"Mappa:", "Scale:":"Scala:", "Reset Colors":"Ripristina colori", "Unselect all":"Deseleziona tutto", "Minimize to system tray":"Riduci nell’area di notifica", "Hold Tab to show overlay":"Tieni premuto Tab per mostrare l’overlay", "Block Shift+Tab":"Blocca Shift+Tab", "Reset to Default Config":"Ripristina configurazione predefinita", "Force Refresh":"Forza aggiornamento", "Pick Color":"Scegli colore", "Hue":"Tonalità", "Hex":"Hex", "OK":"OK", "Cancel":"Annulla", "Circle":"Cerchio", "Square":"Quadrato", "Diamond":"Rombo", "Triangle":"Triangolo", "Star":"Stella", "Dot size":"Dimensione punto", "Outline color":"Colore contorno"
+    },
+    "pt": {
+        "Hunt Map Overlay":"Sobreposição do mapa Hunt", "Types":"Categorias", "Keybinds":"Atalhos", "Presets":"Perfis", "Settings":"Configurações", "Language:":"Idioma:", "Map:":"Mapa:", "Scale:":"Escala:", "Reset Colors":"Redefinir cores", "Unselect all":"Desmarcar tudo", "Minimize to system tray":"Minimizar para a bandeja do sistema", "Hold Tab to show overlay":"Segure Tab para mostrar a sobreposição", "Block Shift+Tab":"Bloquear Shift+Tab", "Reset to Default Config":"Restaurar configuração padrão", "Force Refresh":"Forçar atualização", "Pick Color":"Escolher cor", "Hue":"Matiz", "Hex":"Hex", "OK":"OK", "Cancel":"Cancelar", "Circle":"Círculo", "Square":"Quadrado", "Diamond":"Losango", "Triangle":"Triângulo", "Star":"Estrela", "Dot size":"Tamanho do ponto", "Outline color":"Cor do contorno"
+    },
+    "ja": {
+        "Hunt Map Overlay":"Huntマップオーバーレイ", "Types":"カテゴリ", "Keybinds":"キー設定", "Presets":"プリセット", "Settings":"設定", "Language:":"言語:", "Map:":"マップ:", "Scale:":"倍率:", "Reset Colors":"色をリセット", "Unselect all":"すべて選択解除", "Minimize to system tray":"システムトレイに最小化", "Hold Tab to show overlay":"Tabを押している間オーバーレイを表示", "Block Shift+Tab":"Shift+Tabをブロック", "Reset to Default Config":"初期設定に戻す", "Force Refresh":"強制更新", "Pick Color":"色を選択", "Hue":"色相", "Hex":"16進数", "OK":"OK", "Cancel":"キャンセル", "Circle":"円", "Square":"四角形", "Diamond":"ひし形", "Triangle":"三角形", "Star":"星", "Dot size":"ドットサイズ", "Outline color":"輪郭色"
+    },
     "zh": {
         # Title / tabs
         "Hunt Map Overlay": "猎杀地图叠加",
