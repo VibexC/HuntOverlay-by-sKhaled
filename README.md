@@ -48,6 +48,26 @@ This YouTube video showcases the original features:
 
 https://youtu.be/uo_AdHLiIgo
 
+## Screenshots
+
+### Overlay controls
+
+<img src="screenshots/overlay-controls.png" alt="Hunt Overlay control panel and POI category settings" width="400">
+
+### Crosshair customizer
+
+<img src="screenshots/crosshair-customizer.png" alt="Crosshair customizer and saved crosshair previews" width="400">
+
+### Map overlay with selected POIs
+
+<img src="screenshots/map-overlay-selected-pois.png" alt="Map overlay displaying selected points of interest" width="520">
+
+### Map overlay with all POIs
+
+<img src="screenshots/map-overlay-all-pois.png" alt="Map overlay displaying all points of interest" width="520">
+
+------------------------------------------------------------------------
+
 ------------------------------------------------------------------------
 
 ## Features
